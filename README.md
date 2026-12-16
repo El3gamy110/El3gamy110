@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Ahmed Elagamy<br><br>I'm a **Junior Front-End Developer & Software Engineer** with a degree in Computer Science and Engineering, passionate about building modern, responsive, and user-friendly web applications.<br><br>- 💻 Focused on **React.js, Next.js, JavaScript, and TypeScript**.<br>- 🎨 Building clean, reusable, and maintainable UI components.<br>- 🚀 Experienced in collaborating on real-world projects and working with modern frontend technologies.<br>- 🌱 Always learning, improving my skills, and exploring new technologies.<br>- 🤝 Open to opportunities, collaboration, and exciting projects.<br><br>
+Hi, I'm Ahmed Elagamy<br><br>I'm a **Junior Front-End Developer & Software Engineer** with a degree in Computer Science and Engineering, passionate about building modern, responsive, and user-friendly web applications.<br><br>- 💻 Focused on **React.js, Next.js, JavaScript, and TypeScript**.<br>- 🎨 Building clean, reusable, and maintainable UI components.<br>- 🚀 Experienced in collaborating on real-world projects and working with modern frontend technologies.<br>- 🌱 Always learning, improving my skills, and exploring new technologies.<br>- 🤝 Open to opportunities, collaboration, and exciting projects.<br><br>
 
 
 ## 🌐 Socials:
@@ -17,8 +17,5 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=El3gamy110&limit=5&theme=transparent&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=El3gamy110&icon=9&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
